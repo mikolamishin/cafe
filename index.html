@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кав'ярня "Тепла Чашка"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Кав'ярня "Тепла Чашка"</h1>
+        <p>Оберіть улюблені напої та смаколики</p>
+    </header>
+
+    <main>
+        <section class="menu">
+            <div class="menu-category">
+                <h2>Напої</h2>
+                
+                <div class="menu-item" data-price="50">
+                    <div class="item-info">
+                        <span class="item-name">Еспресо</span>
+                        <span class="item-price">50 грн</span>
+                    </div>
+                    <input type="number" min="0" value="0" class="item-quantity">
+                </div>
+
+                <div class="menu-item" data-price="70">
+                    <div class="item-info">
+                        <span class="item-name">Капучино</span>
+                        <span class="item-price">70 грн</span>
+                    </div>
+                    <input type="number" min="0" value="0" class="item-quantity">
+                </div>
+
+                <div class="menu-item" data-price="85">
+                    <div class="item-info">
+                        <span class="item-name">Лате</span>
+                        <span class="item-price">85 грн</span>
+                    </div>
+                    <input type="number" min="0" value="0" class="item-quantity">
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h2>Їжа та десерти</h2>
+                
+                <div class="menu-item" data-price="65">
+                    <div class="item-info">
+                        <span class="item-name">Круасан класичний</span>
+                        <span class="item-price">65 грн</span>
+                    </div>
+                    <input type="number" min="0" value="0" class="item-quantity">
+                </div>
+
+                <div class="menu-item" data-price="110">
+                    <div class="item-info">
+                        <span class="item-name">Чизкейк Нью-Йорк</span>
+                        <span class="item-price">110 грн</span>
+                    </div>
+                    <input type="number" min="0" value="0" class="item-quantity">
+                </div>
+            </div>
+        </section>
+
+        <section class="order-summary">
+            <h2>Ваше замовлення</h2>
+            <div class="total-block">
+                <span>Загальна сума:</span>
+                <span id="total-price" class="total-price">0</span> <span>грн</span>
+            </div>
+            <button class="order-btn" onclick="alert('Дякуємо за замовлення!')">Підтвердити замовлення</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
